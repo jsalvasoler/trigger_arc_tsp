@@ -8,7 +8,7 @@ This implementation uses C++20.
 
 ## Authors
 
-- **Joan Salvà Soler** - [Website](https://jsalvasoler.vercel.app) - [Email](mailto:jsalvasoler@hotmail.com)
+- **Joan Salvà Soler** - [Website](https://jsalvasoler.pages.dev/) - [Email](mailto:jsalvasoler@hotmail.com)
 - **Grégoire de Lambertye** - [Website](https://gdelambertye.vercel.app/) - [Email](mailto:gregoire.delambertye@gmail.com)
 
 -----
